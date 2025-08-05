@@ -1,0 +1,1 @@
+print("Hello from arquivo1.py")
