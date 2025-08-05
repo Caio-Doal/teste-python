@@ -1,1 +1,4 @@
-f = open('receita-bolo-cenoura.txt', 'r')
+import os
+
+
+f = os.walk('receita-bolo-cenoura.txt', 'r')
